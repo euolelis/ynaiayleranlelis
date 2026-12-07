@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ynaiayleranlelis.lypmkt.com.br/sitemap-index.xml

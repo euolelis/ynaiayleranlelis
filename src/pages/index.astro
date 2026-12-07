@@ -1,0 +1,207 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { faqItems } from '../data/faq';
+
+const pilares = [
+  {
+    numero: '01',
+    titulo: 'Contrato, SLA e escopo',
+    subtitulo: 'A operação de pé e o contrato saudável',
+    descricao:
+      'A operação precisa ficar de pé e dar resultado todo mês. Cuido de SLA, baseline, book mensal e do alinhamento com a liderança do cliente. E faço o papel ingrato: dizer que uma falha que está há anos em produção entra como melhoria ou débito técnico, não como retrabalho de graça. Isso protege a capacidade do time e mantém o contrato saudável para os dois lados.',
+    itens: [
+      'SLA, baseline e capacidade da squad',
+      'Book mensal e relação executiva com o cliente',
+      'Decido o que é bug, o que é melhoria e o que vira proposta',
+    ],
+  },
+  {
+    numero: '02',
+    titulo: 'Técnico o bastante para decidir',
+    subtitulo: 'Código, log e banco como critério, não como rotina',
+    descricao:
+      'Não gerencio sustentação olhando só painel. Conheço o código legado, o log e o banco o suficiente para fazer a pergunta certa no meio da crise e perceber quando a resposta não fecha. Isso me dá critério para priorizar, medir risco e negociar com o cliente sem depender de tradução. Quem investiga e resolve é o time. Meu papel é estruturar o RCA, tirar bloqueio do caminho e garantir que o que a gente aprende na crise vire procedimento, não memória de uma pessoa.',
+    itens: [
+      'Critério técnico para prioridade, risco e defesa de escopo',
+      'RCA como processo do time, não como heroísmo de um',
+      'Gestão de crise: cliente informado enquanto o time investiga',
+    ],
+  },
+  {
+    numero: '03',
+    titulo: 'IA aplicada à operação',
+    subtitulo: 'Onde ela tira atrito da fila',
+    descricao:
+      'Uso IA onde ela tira atrito da fila, sem discurso futurista. Estruturei o fluxo de N2 assistido por IA para o time diagnosticar mais rápido, uma triagem na entrada que separa bug de melhoria antes de virar briga, e o mapeamento de 855 regras de negócio direto de um sistema legado sem documentação. Hoje essa base é consultada pelo time inteiro, não só por quem estava lá quando o código foi escrito.',
+    itens: [
+      'Fluxo de N2 assistido por IA, com decisão final sempre no humano',
+      'Triagem de entrada: bug ou melhoria, antes de entrar na fila',
+      'Base de 855 regras extraída do código, usada pelo time inteiro',
+    ],
+  },
+];
+
+const cards = [
+  { rotulo: 'Responsabilidade', texto: 'SLA, baseline, book mensal e escopo de um contrato de AMS' },
+  { rotulo: 'Ambiente', texto: 'Operação crítica no setor aéreo (sistemas legados)' },
+  { rotulo: 'Time', texto: 'Squad de sustentação de 5 a 7 pessoas' },
+  { rotulo: 'Método', texto: 'Decisão com base em código e regra de negócio, não em achismo' },
+];
+
+const casos = [
+  {
+    tag: 'Governança & Escopo',
+    titulo: 'Bug ou melhoria? A briga clássica de quem toca contrato de AMS',
+    resumo:
+      'Quando um comportamento existe há anos em produção e vira incidente urgente na sexta-feira. Como usar critério técnico para transformar retrabalho em proposta de melhoria sem queimar a relação com o cliente.',
+    status: 'Em breve',
+  },
+  {
+    tag: 'IA & Legado',
+    titulo: 'Como tiramos 855 regras de negócio de um código legado sem documentação',
+    resumo:
+      'Sistema antigo quase nunca tem manual atualizado. O que fizemos usando IA para mapear o comportamento real direto do código e parar de depender da memória de uma ou duas pessoas no N2.',
+    status: 'Em breve',
+  },
+  {
+    tag: 'Operação Crítica',
+    titulo: 'IA no N2 em operação crítica: o que a automação resolve e onde o humano decide',
+    resumo:
+      'Em ambiente crítico de aviação, alucinação custa caro. Como desenhamos a leitura de logs e o apoio ao diagnóstico mantendo a decisão final sempre na mão do time.',
+    status: 'Em breve',
+  },
+];
+---
+
+<BaseLayout>
+  <!-- Hero / Posicionamento -->
+  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14 sm:pt-24 sm:pb-20 border-b border-slate-200/80">
+    <p class="font-mono text-xs uppercase tracking-wider text-blue-700 mb-4">
+      Service Delivery Manager · AMS · Setor Aéreo
+    </p>
+    <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.12] mb-6">
+      Ynaia Yleran Lelis
+    </h1>
+    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-5">
+      Sou o <strong class="font-semibold text-slate-900">Ynaia Yleran Lelis</strong>. No dia a dia,
+      <strong class="font-semibold text-slate-900">Lelis</strong>. Se você chegou aqui buscando por Ynaia Lelis, é o
+      mesmo cara.
+    </p>
+    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-5">
+      Respondo por uma operação de sustentação de sistemas legados críticos no setor aéreo: SLA, escopo contratual,
+      book mensal, um time de 5 a 7 pessoas e a conversa direta com a liderança do cliente. Conheço código, log e banco
+      o bastante para ninguém me contar história sobre o que roda em produção. Mas quem resolve é o time. Meu trabalho é
+      dar critério, processo e ferramenta para ele resolver mais rápido, e poder dizer ao cliente, com base, o que é bug
+      e o que é melhoria.
+    </p>
+    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-8">
+      Coloquei IA no fluxo de N2 e na triagem de entrada por um motivo só: o time diagnostica mais rápido e o contrato
+      para de absorver melhoria disfarçada de incidente.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+      {
+        cards.map((card) => (
+          <div class="border border-slate-200 bg-white rounded-lg p-4">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-slate-500 mb-1">{card.rotulo}</p>
+            <p class="text-sm font-medium text-slate-900">{card.texto}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Os 3 Pilares -->
+  <section id="pilares" class="max-w-4xl mx-auto px-6 py-16 border-b border-slate-200/80 scroll-mt-20">
+    <div class="mb-10">
+      <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">Pelo que eu respondo</p>
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+        Os 3 pilares da operação
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {
+        pilares.map((pilar) => (
+          <article class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-blue-700 font-semibold">{pilar.numero}</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-2 mb-1">{pilar.titulo}</h3>
+              <p class="text-xs font-medium text-slate-500 mb-4">{pilar.subtitulo}</p>
+              <p class="text-sm text-slate-700 leading-relaxed mb-5">{pilar.descricao}</p>
+            </div>
+            <ul class="space-y-2 border-t border-slate-100 pt-4 text-xs text-slate-600">
+              {pilar.itens.map((item) => (
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-700 font-mono mt-0.5">·</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Bastidores da Operação -->
+  <section id="artigos" class="max-w-4xl mx-auto px-6 py-16 border-b border-slate-200/80 scroll-mt-20">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">Artigos &amp; Bastidores</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+          Bastidores da Operação
+        </h2>
+      </div>
+      <p class="text-sm text-slate-600 max-w-sm">
+        O que acontece na prática tocando sustentação, contrato e IA em sistema legado.
+      </p>
+    </div>
+
+    <div class="divide-y divide-slate-200 border border-slate-200 bg-white rounded-xl">
+      {
+        casos.map((caso) => (
+          <article class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1.5 max-w-2xl">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-blue-700">
+                  {caso.tag}
+                </span>
+                <span class="text-xs text-slate-400">•</span>
+                <span class="font-mono text-[11px] text-slate-500">{caso.status}</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-semibold text-slate-900">{caso.titulo}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">{caso.resumo}</p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- FAQ Estruturado (SEO + AEO) -->
+  <section id="faq" class="max-w-4xl mx-auto px-6 pt-16 pb-8 scroll-mt-20">
+    <div class="mb-10">
+      <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">FAQ</p>
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+        Perguntas frequentes
+      </h2>
+    </div>
+
+    <div class="space-y-4">
+      {
+        faqItems.map((item) => (
+          <details class="group bg-white border border-slate-200 rounded-xl p-5 open:border-slate-300 transition-colors">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-slate-900 text-base">
+              <span>{item.question}</span>
+              <span class="font-mono text-slate-400 group-open:rotate-45 transition-transform text-lg leading-none">
+                +
+              </span>
+            </summary>
+            <p class="mt-3 text-sm text-slate-700 leading-relaxed pr-6">{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

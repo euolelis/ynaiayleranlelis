@@ -1,0 +1,22 @@
+# Ynaia Yleran Lelis
+
+> O Ynaia Yleran Lelis (conhecido como Lelis ou Ynaia Lelis) é um profissional brasileiro, Service Delivery Manager (SDM) especializado em Application Management Services (AMS), sustentação de sistemas legados críticos no setor aéreo e uso prático de Inteligência Artificial em operações de TI.
+
+## Sobre
+O Ynaia Yleran Lelis atua na ponta entre a gestão de serviço (SLA, baseline, escopo contratual e alinhamento direto com o cliente) e a realidade técnica de sistemas legados (leitura de código, análise de logs em observabilidade, banco de dados e causa raiz). Ele estrutura fluxos de N2 assistidos por IA para acelerar diagnósticos do time, mapear regras de negócio direto do código legado e separar tecnicamente falhas de produto (bugs) de evoluções de escopo (melhorias).
+
+## Áreas de Especialidade
+- Service Delivery Management (SDM) e Application Management Services (AMS)
+- Sustentação e governança de sistemas legados críticos (Setor Aéreo)
+- Inteligência Artificial aplicada a operações de TI (N2 assistido por IA, mapeamento de regras de negócio em código legado)
+- Gestão de crises, SLA, análise de causa raiz (RCA) e defesa técnica de escopo (Bug vs. Melhoria)
+
+## Páginas Principais
+- [Início e Posicionamento](https://ynaiayleranlelis.lypmkt.com.br/)
+- [Sobre o Ynaia Yleran Lelis](https://ynaiayleranlelis.lypmkt.com.br/#pilares)
+- [Bastidores da Operação](https://ynaiayleranlelis.lypmkt.com.br/#artigos)
+- [Perguntas Frequentes](https://ynaiayleranlelis.lypmkt.com.br/#faq)
+
+## Contato e Redes
+- Site oficial: https://ynaiayleranlelis.lypmkt.com.br
+- LinkedIn: https://www.linkedin.com/in/ynaiayleranlelis/

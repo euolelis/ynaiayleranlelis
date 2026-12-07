@@ -1,0 +1,56 @@
+---
+import { faqItems, type FaqItem } from '../data/faq';
+
+interface Props {
+  includeFaq?: boolean;
+  customFaq?: FaqItem[];
+}
+
+const { includeFaq = true, customFaq } = Astro.props;
+const activeFaq = customFaq ?? faqItems;
+
+const personSchema = {
+  '@type': 'Person',
+  '@id': 'https://ynaiayleranlelis.lypmkt.com.br/#person',
+  name: 'Ynaia Yleran Lelis',
+  alternateName: ['Lelis', 'Ynaia Lelis'],
+  gender: 'Male',
+  jobTitle: 'Service Delivery Manager · AMS · Setor Aéreo',
+  description:
+    'O Ynaia Yleran Lelis é um Service Delivery Manager especializado em Application Management Services (AMS), sustentação de sistemas legados críticos no setor aéreo e uso prático de IA em operações de TI.',
+  url: 'https://ynaiayleranlelis.lypmkt.com.br',
+  sameAs: ['https://www.linkedin.com/in/ynaiayleranlelis/'],
+  knowsAbout: [
+    'Service Delivery Management',
+    'Application Management Services (AMS)',
+    'Sustentação de Sistemas Legados Críticos',
+    'Setor Aéreo',
+    'Inteligência Artificial Aplicada a Operações de TI',
+    'Gestão de SLA e Baseline Contratual',
+    'Análise de Causa Raiz (RCA)',
+    'Defesa Técnica de Escopo e Change Request',
+  ],
+};
+
+const faqSchema = {
+  '@type': 'FAQPage',
+  '@id': 'https://ynaiayleranlelis.lypmkt.com.br/#faq',
+  mainEntity: activeFaq.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+
+const graph = includeFaq ? [personSchema, faqSchema] : [personSchema];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': graph,
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
