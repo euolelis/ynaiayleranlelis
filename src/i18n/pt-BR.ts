@@ -46,6 +46,15 @@ export const ptBR: LocaleContent = {
     items: [
       {
         date: '09 dez 2026',
+        category: 'Gestão de Incidentes',
+        title: 'Relatório regulatório zerado por um mês: por que o sistema não avisou?',
+        summary:
+          'Um relatório regulatório de carga por voo saiu zerado para todos os aeroportos durante um mês, sem um erro no log. Por que quatro reclamações não viraram incidente, o que a configuração de produção escondia e o que virou padrão no time.',
+        tags: ['#operacoes', '#governanca', '#setor-aereo'],
+        href: '/artigos/relatorio-zerado-sistema-nao-avisou/',
+      },
+      {
+        date: '09 dez 2026',
         category: 'Gestão de Crise',
         title: 'Login falhando em três sistemas ao mesmo tempo: o problema é a aplicação?',
         summary:

@@ -46,6 +46,14 @@ export const en: LocaleContent = {
     items: [
       {
         date: 'Coming soon',
+        category: 'Incident Management',
+        title: 'A regulatory report came out empty for a month: why did the system never raise an alarm?',
+        summary:
+          'A cargo-per-flight regulatory report went out with zeros for every airport for a month, without a single error in the logs. Why four complaints never became one incident, what the production config was hiding and what became standard for the team.',
+        tags: ['#operations', '#governance', '#aviation'],
+      },
+      {
+        date: 'Coming soon',
         category: 'Governance & Scope',
         title: 'Bug or enhancement? The classic fight for anyone running an application support contract',
         summary:

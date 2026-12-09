@@ -46,6 +46,14 @@ export const es: LocaleContent = {
     items: [
       {
         date: 'Próximamente',
+        category: 'Gestión de Incidentes',
+        title: 'Un informe regulatorio salió en cero durante un mes: ¿por qué el sistema no avisó?',
+        summary:
+          'Un informe regulatorio de carga por vuelo salió en cero para todos los aeropuertos durante un mes, sin un solo error en el log. Por qué cuatro reclamos no se convirtieron en un incidente, qué escondía la configuración de producción y qué quedó como estándar en el equipo.',
+        tags: ['#operaciones', '#gobernanza', '#sector-aereo'],
+      },
+      {
+        date: 'Próximamente',
         category: 'Gobernanza y Alcance',
         title: '¿Bug o mejora? La pelea clásica de quien lleva un contrato de soporte de sistemas',
         summary:
