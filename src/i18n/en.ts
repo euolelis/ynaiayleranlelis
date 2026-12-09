@@ -46,10 +46,10 @@ export const en: LocaleContent = {
     items: [
       {
         date: 'Coming soon',
-        category: 'Incident Management',
-        title: 'A regulatory report came out empty for a month: why did the system never raise an alarm?',
+        category: 'Operations Management',
+        title: 'Silent failure: why did the system never warn that a report was going out empty?',
         summary:
-          'A cargo-per-flight regulatory report went out with zeros for every airport for a month, without a single error in the logs. Why four complaints never became one incident, what the production config was hiding and what became standard for the team.',
+          'An operational report went out with zeros every day, on time, and the system never logged an error. The management lesson on silent failures, the rule of connecting repeated symptoms at the second alert and why prevention costs less than diagnosis.',
         tags: ['#operations', '#governance', '#aviation'],
       },
       {

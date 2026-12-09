@@ -46,10 +46,10 @@ export const es: LocaleContent = {
     items: [
       {
         date: 'Próximamente',
-        category: 'Gestión de Incidentes',
-        title: 'Un informe regulatorio salió en cero durante un mes: ¿por qué el sistema no avisó?',
+        category: 'Gestión de Operaciones',
+        title: 'Falla silenciosa: ¿por qué el sistema no avisó que un informe salía en cero?',
         summary:
-          'Un informe regulatorio de carga por vuelo salió en cero para todos los aeropuertos durante un mes, sin un solo error en el log. Por qué cuatro reclamos no se convirtieron en un incidente, qué escondía la configuración de producción y qué quedó como estándar en el equipo.',
+          'Un informe operativo salió en cero todos los días, a tiempo, y el sistema nunca registró un error. La lección de gestión sobre fallas silenciosas, la regla de conectar síntomas repetidos al segundo aviso y por qué prevenir cuesta menos que diagnosticar.',
         tags: ['#operaciones', '#gobernanza', '#sector-aereo'],
       },
       {

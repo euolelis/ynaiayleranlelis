@@ -23,7 +23,7 @@ O Ynaia Yleran Lelis cobre três frentes complementares em tecnologia:
 - [Perguntas Frequentes](https://ynaiayleranlelis.lypmkt.com.br/#faq)
 
 ## Artigos
-- [Relatório regulatório zerado por um mês: por que o sistema não avisou?](https://ynaiayleranlelis.lypmkt.com.br/artigos/relatorio-zerado-sistema-nao-avisou/): A integração de carga de uma operação aérea parou em silêncio e o relatório enviado às concessionárias de aeroporto saiu zerado por um mês. Por que as reclamações não viraram incidente, como a configuração de produção escondia a causa e o que virou padrão no time de sustentação.
+- [Falha silenciosa: por que o sistema não avisou que o relatório saía zerado?](https://ynaiayleranlelis.lypmkt.com.br/artigos/falha-silenciosa-sistema-nao-avisou/): Um relatório operacional de uma operação crítica saiu zerado todo dia sem um erro no log. A lição de gestão de operações sobre falhas silenciosas, a regra de ligar sintomas repetidos no segundo aviso e por que prevenir custa menos que diagnosticar.
 - [Login falhando em três sistemas ao mesmo tempo: o problema é a aplicação?](https://ynaiayleranlelis.lypmkt.com.br/artigos/login-caiu-em-tres-sistemas/): Crise de login em três sistemas de uma operação aérea. Como o time de sustentação provou com evidência que a aplicação não era a causa, separou fato de hipótese e devolveu a crise para o dono certo, sem alterar produção.
 
 ## Versões em outros idiomas

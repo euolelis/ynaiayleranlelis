@@ -46,12 +46,12 @@ export const ptBR: LocaleContent = {
     items: [
       {
         date: '09 dez 2026',
-        category: 'Gestão de Incidentes',
-        title: 'Relatório regulatório zerado por um mês: por que o sistema não avisou?',
+        category: 'Gestão de Operações',
+        title: 'Falha silenciosa: por que o sistema não avisou que o relatório saía zerado?',
         summary:
-          'Um relatório regulatório de carga por voo saiu zerado para todos os aeroportos durante um mês, sem um erro no log. Por que quatro reclamações não viraram incidente, o que a configuração de produção escondia e o que virou padrão no time.',
+          'Um relatório operacional saiu zerado todo dia, no horário, e o sistema não registrou um erro. A lição de gestão sobre falhas silenciosas, a regra de ligar sintomas repetidos no segundo aviso e por que prevenir custa menos que diagnosticar.',
         tags: ['#operacoes', '#governanca', '#setor-aereo'],
-        href: '/artigos/relatorio-zerado-sistema-nao-avisou/',
+        href: '/artigos/falha-silenciosa-sistema-nao-avisou/',
       },
       {
         date: '09 dez 2026',
