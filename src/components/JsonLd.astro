@@ -1,25 +1,31 @@
 ---
-import { faqItems, type FaqItem } from '../data/faq';
+import { getContent } from '../i18n';
+import type { Locale } from '../i18n/types';
+import type { FaqItem } from '../data/faq';
 
 interface Props {
+  locale?: Locale;
   includeFaq?: boolean;
   customFaq?: FaqItem[];
 }
 
-const { includeFaq = true, customFaq } = Astro.props;
-const activeFaq = customFaq ?? faqItems;
+const { locale = 'pt-BR', includeFaq = true, customFaq } = Astro.props;
+const content = getContent(locale);
+const activeFaq = customFaq ?? content.faq.items;
+
+const siteUrl = 'https://ynaiayleranlelis.lypmkt.com.br';
+const pageUrl = `${siteUrl}${content.pathPrefix}/`;
 
 const personSchema = {
   '@type': 'Person',
-  '@id': 'https://ynaiayleranlelis.lypmkt.com.br/#person',
+  '@id': `${siteUrl}/#person`,
   name: 'Ynaia Yleran Lelis',
   alternateName: ['Lelis', 'Ynaia Lelis'],
   gender: 'Male',
-  jobTitle: 'Líder de Operações e Entregas de Tecnologia',
-  description:
-    'O Ynaia Yleran Lelis é um profissional com mais de 15 anos em tecnologia, líder de operações e entregas de tecnologia atuando no ciclo completo: operação de sistemas críticos e gestão de contratos no setor aéreo, entrega ponta a ponta de produtos digitais do zero (como plataforma de esportes e projeto de energia solar) e consultoria paralela com IA aplicada ao atendimento e à rotina de empresas, com decisão final sempre no humano.',
-  url: 'https://ynaiayleranlelis.lypmkt.com.br',
-  image: 'https://ynaiayleranlelis.lypmkt.com.br/og-image.png',
+  jobTitle: content.meta.jobTitle,
+  description: content.meta.personDescription,
+  url: siteUrl,
+  image: `${siteUrl}/og-image.png`,
   sameAs: ['https://www.linkedin.com/in/ynaiayleranlelis/'],
   knowsAbout: [
     'Service Delivery Management',
@@ -38,7 +44,8 @@ const personSchema = {
 
 const faqSchema = {
   '@type': 'FAQPage',
-  '@id': 'https://ynaiayleranlelis.lypmkt.com.br/#faq',
+  '@id': `${pageUrl}#faq`,
+  inLanguage: content.htmlLang,
   mainEntity: activeFaq.map((item) => ({
     '@type': 'Question',
     name: item.question,

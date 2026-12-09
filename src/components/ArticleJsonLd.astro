@@ -1,0 +1,42 @@
+---
+/**
+ * Schema Article de um artigo do blog. O author aponta para o @id do Person
+ * que o JsonLd.astro já emite no <head> de toda página.
+ */
+interface Props {
+  url: string;
+  headline: string;
+  description: string;
+  datePublished: Date;
+  dateModified?: Date;
+  category: string;
+  tags: string[];
+}
+
+const { url, headline, description, datePublished, dateModified, category, tags } = Astro.props;
+
+const siteUrl = 'https://ynaiayleranlelis.lypmkt.com.br';
+const personId = `${siteUrl}/#person`;
+const toIsoDate = (d: Date) => d.toISOString().slice(0, 10);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  url,
+  mainEntityOfPage: url,
+  headline,
+  description,
+  inLanguage: 'pt-BR',
+  datePublished: toIsoDate(datePublished),
+  dateModified: toIsoDate(dateModified ?? datePublished),
+  articleSection: category,
+  keywords: tags.map((t) => t.replace(/^#/, '')).join(', '),
+  image: `${siteUrl}/og-image.png`,
+  author: { '@id': personId },
+  publisher: { '@id': personId },
+  isPartOf: { '@type': 'WebSite', url: siteUrl, name: 'Ynaia Yleran Lelis' },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />

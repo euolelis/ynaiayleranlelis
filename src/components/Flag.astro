@@ -1,0 +1,44 @@
+---
+import type { FlagCode } from '../i18n/types';
+
+interface Props {
+  code: FlagCode;
+  class?: string;
+}
+
+const { code, class: className = '' } = Astro.props;
+---
+
+{
+  code === 'br' && (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" class={className} aria-hidden="true" focusable="false">
+      <rect width="3" height="2" fill="#009c3b" />
+      <path d="M1.5 0.25 2.75 1 1.5 1.75 0.25 1z" fill="#ffdf00" />
+      <circle cx="1.5" cy="1" r="0.42" fill="#002776" />
+    </svg>
+  )
+}
+{
+  code === 'us' && (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" class={className} aria-hidden="true" focusable="false">
+      <rect width="3" height="2" fill="#b22234" />
+      <g fill="#ffffff">
+        <rect y="0.1538" width="3" height="0.1538" />
+        <rect y="0.4615" width="3" height="0.1538" />
+        <rect y="0.7692" width="3" height="0.1538" />
+        <rect y="1.0769" width="3" height="0.1538" />
+        <rect y="1.3846" width="3" height="0.1538" />
+        <rect y="1.6923" width="3" height="0.1538" />
+      </g>
+      <rect width="1.2" height="1.0769" fill="#3c3b6e" />
+    </svg>
+  )
+}
+{
+  code === 'es' && (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" class={className} aria-hidden="true" focusable="false">
+      <rect width="3" height="2" fill="#aa151b" />
+      <rect y="0.5" width="3" height="1" fill="#f1bf00" />
+    </svg>
+  )
+}

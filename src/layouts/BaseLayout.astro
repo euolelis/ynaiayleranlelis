@@ -1,27 +1,53 @@
 ---
 import '../styles/global.css';
 import JsonLd from '../components/JsonLd.astro';
+import LangSwitcher from '../components/LangSwitcher.astro';
+import { getContent, locales, localizePath } from '../i18n';
+import type { Locale } from '../i18n/types';
 
 interface Props {
+  locale?: Locale;
   title?: string;
   description?: string;
   includeFaqSchema?: boolean;
+  /** false em páginas que existem só em um idioma (ex.: artigos): sem hreflang, sem og:locale:alternate, bandeiras levam para a home de cada idioma. */
+  alternates?: boolean;
 }
 
 const {
-  title = 'Ynaia Yleran Lelis | Operações e Entregas de Tecnologia',
-  description = 'O Ynaia Yleran Lelis (Lelis) lidera operações e entregas de tecnologia: sistemas críticos na aviação, produtos digitais do zero e IA aplicada a negócios.',
+  locale,
+  title: titleProp,
+  description: descriptionProp,
   includeFaqSchema = true,
+  alternates = true,
 } = Astro.props;
 
+const content = getContent(locale ?? Astro.currentLocale);
+const title = titleProp ?? content.meta.title;
+const description = descriptionProp ?? content.meta.description;
+
 const siteUrl = Astro.site ?? new URL('https://ynaiayleranlelis.lypmkt.com.br');
-const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
+const pathname = Astro.url.pathname;
+const canonicalUrl = new URL(localizePath(pathname, content.locale), siteUrl).toString();
+const homeHref = `${content.pathPrefix}/`;
+const switcherPath = alternates ? pathname : '/';
 const ogImageUrl = new URL('/og-image.png', siteUrl).toString();
-const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecnologia';
+const ogImageAlt = content.meta.ogImageAlt;
+
+const alternateLinks = locales.map((code) => {
+  const target = getContent(code);
+  return {
+    locale: code,
+    hreflang: target.htmlLang,
+    ogLocale: target.ogLocale,
+    href: new URL(localizePath(pathname, code), siteUrl).toString(),
+  };
+});
+const xDefaultHref = alternateLinks.find((a) => a.locale === 'pt-BR')?.href ?? canonicalUrl;
 ---
 
 <!doctype html>
-<html lang="pt-BR">
+<html lang={content.htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -29,12 +55,20 @@ const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecn
     <meta name="description" content={description} />
     <meta name="author" content="Ynaia Yleran Lelis" />
     <link rel="canonical" href={canonicalUrl} />
+    {alternates && alternateLinks.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {alternates && <link rel="alternate" hreflang="x-default" href={xDefaultHref} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale" content={content.ogLocale} />
+    {
+      alternates &&
+        alternateLinks
+          .filter((a) => a.locale !== content.locale)
+          .map((a) => <meta property="og:locale:alternate" content={a.ogLocale} />)
+    }
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
@@ -51,7 +85,7 @@ const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecn
     <meta name="twitter:image" content={ogImageUrl} />
     <meta name="twitter:image:alt" content={ogImageAlt} />
 
-    <JsonLd includeFaq={includeFaqSchema} />
+    <JsonLd locale={content.locale} includeFaq={includeFaqSchema} />
 
     <!-- Evita flash de tema errado ao carregar -->
     <script is:inline>
@@ -67,18 +101,36 @@ const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecn
   <body class="min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
     <!-- Top Navbar estilo editorial técnico -->
     <header class="border-b border-neutral-200 dark:border-neutral-800 bg-white/95 dark:bg-[#111111]/95 backdrop-blur-sm sticky top-0 z-30">
-      <div class="max-w-4xl mx-auto px-5 h-14 flex items-center justify-between gap-4">
+      <div class="max-w-4xl mx-auto px-5 min-h-14 py-2 flex flex-wrap items-center gap-x-4 gap-y-2">
         <a
-          href="/"
-          class="font-mono text-sm font-bold tracking-tight text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors shrink-0"
+          href={homeHref}
+          class="font-mono text-sm font-bold tracking-tight text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors shrink-0 mr-auto"
         >
           Ynaia Yleran Lelis
         </a>
 
-        <nav aria-label="Navegação principal" class="flex items-center gap-4 sm:gap-5 text-sm text-neutral-600 dark:text-neutral-400">
-          <a href="#pilares" class="hover:text-neutral-950 dark:hover:text-white transition-colors">Pilares</a>
-          <a href="#artigos" class="hover:text-neutral-950 dark:hover:text-white transition-colors">Artigos &amp; Casos</a>
-          <a href="#faq" class="hover:text-neutral-950 dark:hover:text-white transition-colors">FAQ</a>
+        <!-- Idioma (bandeiras) e tema: ficam na primeira linha junto do nome em telas pequenas -->
+        <div class="order-2 md:order-3 flex items-center gap-2 shrink-0">
+          <LangSwitcher current={content.locale} pathname={switcherPath} />
+
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label={content.ui.themeToggle}
+            class="p-1.5 rounded-md border border-neutral-200 dark:border-neutral-800 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer"
+          >
+            <span class="dark:hidden font-mono text-xs px-1">☾</span>
+            <span class="hidden dark:inline font-mono text-xs px-1">☀</span>
+          </button>
+        </div>
+
+        <nav
+          aria-label={content.ui.mainNav}
+          class="order-3 md:order-2 w-full md:w-auto flex items-center gap-4 sm:gap-5 text-sm text-neutral-600 dark:text-neutral-400"
+        >
+          <a href={`${homeHref}#pilares`} class="hover:text-neutral-950 dark:hover:text-white transition-colors">{content.ui.navPillars}</a>
+          <a href={`${homeHref}#artigos`} class="hover:text-neutral-950 dark:hover:text-white transition-colors">{content.ui.navArticles}</a>
+          <a href={`${homeHref}#faq`} class="hover:text-neutral-950 dark:hover:text-white transition-colors">{content.ui.navFaq}</a>
           <a
             href="https://www.linkedin.com/in/ynaiayleranlelis/"
             target="_blank"
@@ -87,16 +139,6 @@ const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecn
           >
             LinkedIn
           </a>
-
-          <button
-            id="theme-toggle"
-            type="button"
-            aria-label="Alternar tema claro/escuro"
-            class="p-1.5 rounded-md border border-neutral-200 dark:border-neutral-800 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer"
-          >
-            <span class="dark:hidden font-mono text-xs px-1">☾</span>
-            <span class="hidden dark:inline font-mono text-xs px-1">☀</span>
-          </button>
         </nav>
       </div>
     </header>
@@ -109,7 +151,7 @@ const ogImageAlt = 'Ynaia Yleran Lelis, Líder de Operações e Entregas de Tecn
       <div class="max-w-4xl mx-auto px-5 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-neutral-500 dark:text-neutral-400">
         <div>
           <p class="font-semibold text-neutral-800 dark:text-neutral-200">Ynaia Yleran Lelis</p>
-          <p class="mt-0.5">Líder de Operações e Entregas de Tecnologia</p>
+          <p class="mt-0.5">{content.meta.jobTitle}</p>
         </div>
         <div class="flex items-center gap-4 font-mono">
           <a
