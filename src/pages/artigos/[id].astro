@@ -16,13 +16,14 @@ const pageTitle = `${seoTitle ?? title} | Ynaia Yleran Lelis`;
 const siteUrl = Astro.site ?? new URL('https://ynaiayleranlelis.lypmkt.com.br');
 const articleUrl = new URL(`/artigos/${artigo.id}/`, siteUrl).toString();
 
-/* A data vem do frontmatter como meia-noite UTC; sem timeZone: 'UTC' ela viraria o dia anterior no Brasil. */
-const dateLabel = date.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+/* A data vem do frontmatter como meia-noite UTC; formatar em UTC evita cair no dia anterior no Brasil. Mesmo formato do feed da home: "09 dez 2026". */
+const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 const dateIso = date.toISOString().slice(0, 10);
+const dateLabel = `${dateIso.slice(8, 10)} ${meses[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
 const indice = headings.filter((h) => h.depth === 2);
 ---
 
-<BaseLayout title={pageTitle} description={description} includeFaqSchema={false}>
+<BaseLayout title={pageTitle} description={description} includeFaqSchema={false} alternates={false}>
   <ArticleJsonLd
     url={articleUrl}
     headline={title}

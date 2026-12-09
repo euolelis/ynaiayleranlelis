@@ -45,6 +45,15 @@ export const ptBR: LocaleContent = {
     subtitle: 'O que acontece na prática tocando operação crítica, produtos do zero e IA aplicada a negócios.',
     items: [
       {
+        date: '09 dez 2026',
+        category: 'Gestão de Crise',
+        title: 'Login falhando em três sistemas ao mesmo tempo: o problema é a aplicação?',
+        summary:
+          'Três sistemas de uma operação aérea sem login na mesma madrugada, com a mesma mensagem. Como provar com evidência que a aplicação não era a causa e devolver a crise para quem era dono dela, sem mexer em produção.',
+        tags: ['#operacoes', '#governanca', '#setor-aereo'],
+        href: '/artigos/login-caiu-em-tres-sistemas/',
+      },
+      {
         date: 'Em breve',
         category: 'Governança & Escopo',
         title: 'Bug ou melhoria? A briga clássica de quem toca contrato de sustentação de sistemas',

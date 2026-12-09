@@ -1,13 +1,13 @@
 ---
 title: "Login falhando em três sistemas ao mesmo tempo: o problema é a aplicação?"
 seoTitle: "Login caiu em três sistemas de uma vez"
-description: "Três sistemas de uma operação aérea sem login na mesma madrugada. Como provar com evidência que a aplicação não era a causa e devolver a crise ao dono certo."
+description: "Três sistemas de uma operação aérea sem login ao mesmo tempo. Como provar com evidência que a aplicação não era a causa e devolver a crise ao dono certo."
 date: 2026-12-09
 category: "Gestão de Crise"
 tags: ["#operacoes", "#governanca", "#setor-aereo"]
 ---
 
-Quase nunca. Quando três sistemas diferentes param de autenticar na mesma hora, com a mesma mensagem, o suspeito é o que eles compartilham, não o código de cada um. Nesta crise, numa grande companhia aérea, o trabalho do time de sustentação foi provar isso rápido, com evidência, e devolver o problema para quem era dono dele.
+Quase nunca. Quando três sistemas param de autenticar na mesma hora, com a mesma mensagem, o suspeito é o que eles compartilham. Não é o código de cada um. Nesta crise, numa grande companhia aérea, o trabalho do time de sustentação foi provar isso rápido, com evidência. E devolver o problema para quem era dono dele.
 
 ## A madrugada em que o login parou
 
@@ -27,7 +27,7 @@ Numa crise de infra do cliente, o papel da sustentação não é achar a causa. 
 
 - Produção contra homologação. Em homologação o login funcionava. Mesmo código, ambiente diferente. Primeiro sinal de que o problema não estava na aplicação.
 - Saúde da API de autenticação, com o time de infra: instâncias saudáveis no cluster, nenhuma alteração recente, nenhum erro relevante nos logs.
-- Rastreio do fluxo de login na ferramenta de observabilidade, junto com o dev do portal: a chamada de saída da API para o provedor de identidade estourava o timeout de 30 segundos. A falha estava na saída, não no código.
+- Rastreio do fluxo de login na ferramenta de observabilidade, junto com o dev do portal. A chamada de saída da API para o provedor de identidade estourava o timeout de 30 segundos. A falha estava na saída, não no código.
 - Firewall, com a segurança do cliente: nenhum bloqueio para o provedor de identidade.
 
 Com essas quatro evidências na mão, a aplicação saiu da mesa de suspeitos. Por escrito, no chamado, para a liderança do cliente ler.
@@ -40,9 +40,9 @@ Então no chamado ficou escrito assim: causa provável, não confirmada. Parece 
 
 ## Devolver a crise para o dono certo
 
-Com a aplicação descartada e a causa apontando para a nuvem, a crise mudou de dono. O fornecedor de infra e a infra do cliente abriram chamado com o provedor da nuvem. A sustentação saiu da investigação de DNS, que não é nossa, e ficou no que é nosso: validar com a mesa de operação quando o acesso voltou e confirmar o login em produção.
+Com a aplicação descartada e a causa apontando para a nuvem, a crise mudou de dono. O fornecedor de infra e a infra do cliente abriram chamado com o provedor da nuvem. A sustentação saiu da investigação de DNS, que não é nossa. Ficou no que é nosso: validar o acesso com a mesa de operação e confirmar o login em produção.
 
-Isso é governança de contrato, não burocracia. Se o time de sustentação absorve a investigação de infra do cliente, o contrato paga pela instabilidade de uma nuvem que ele não opera. Dizer "isso não é nosso" com evidência na mão é parte do trabalho.
+Isso é governança de contrato, não burocracia. Se a sustentação absorve a investigação de infra do cliente, o contrato paga pela instabilidade de uma nuvem que ele não opera. Dizer "isso não é nosso" com evidência na mão é parte do trabalho.
 
 ## Nenhuma alteração em produção
 
@@ -57,13 +57,13 @@ Entrou no chamado como ponto de atenção separado, com a frase "não é a causa
 ## O que fica de padrão
 
 - Atualização de crise em cinco blocos: sintoma, atuação, causa provável, normalização e status. Foi o formato usado nesse chamado e é o que o time passa a usar, não só eu.
-- Mapa de dependência de autenticação no runbook de crise. Login falhando em mais de um sistema: olhar primeiro a API de autenticação e a saída para o provedor de identidade, antes de abrir qualquer código.
+- Mapa de dependência de autenticação no runbook de crise. Login falhando em mais de um sistema: olhar primeiro a API de autenticação e a saída para o provedor de identidade. Só depois abrir código.
 - Ponto de atenção que não é causa vira chamado próprio, fora da crise.
 
 ## O que eu faria diferente
 
-Nessa crise, eu mesmo rodei boa parte do rastreio: o teste de produção contra homologação e a análise do fluxo na observabilidade. Deu certo, e foi rápido. Mas não deixou ninguém do time mais preparado para a próxima crise de login. Na próxima, o dev do sistema roda o teste e o rastreio, e eu fico com o que só eu faço: coordenar infra, fornecedor, segurança e operação, e manter a liderança do cliente informada.
+Nessa crise, eu mesmo rodei boa parte do rastreio: o teste de produção contra homologação e a análise do fluxo na observabilidade. Deu certo, e foi rápido. Mas não deixou ninguém do time mais preparado para a próxima crise de login. Na próxima, o dev do sistema roda o teste e o rastreio. Eu fico com o que só eu faço: coordenar infra, fornecedor, segurança e operação e manter a liderança do cliente informada.
 
-Outra coisa: separar na ponta do lápis as horas de apoio a uma crise de infra do cliente das horas de sustentação da aplicação. Se isso não está separado, o contrato acabou de pagar pela instabilidade da nuvem.
+Outra coisa: separar na ponta do lápis as horas de apoio à infra do cliente das horas de sustentação da aplicação. Se isso não está separado, o contrato acabou de pagar pela instabilidade da nuvem.
 
 E uma pergunta que ficou aberta. Não teve IA nessa crise. O assistente de IA que a gente usa no diagnóstico de chamados teria apontado "três sistemas, mesma API de autenticação" antes de mim? Não sei. Vale testar na próxima, porque é exatamente o tipo de padrão que ele deveria pegar.

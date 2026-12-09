@@ -22,6 +22,9 @@ O Ynaia Yleran Lelis cobre três frentes complementares em tecnologia:
 - [Bastidores da Operação e Entregas](https://ynaiayleranlelis.lypmkt.com.br/#artigos)
 - [Perguntas Frequentes](https://ynaiayleranlelis.lypmkt.com.br/#faq)
 
+## Artigos
+- [Login falhando em três sistemas ao mesmo tempo: o problema é a aplicação?](https://ynaiayleranlelis.lypmkt.com.br/artigos/login-caiu-em-tres-sistemas/): Crise de login em três sistemas de uma operação aérea. Como o time de sustentação provou com evidência que a aplicação não era a causa, separou fato de hipótese e devolveu a crise para o dono certo, sem alterar produção.
+
 ## Versões em outros idiomas
 - [English version](https://ynaiayleranlelis.lypmkt.com.br/en/): Ynaia Yleran Lelis, Technology Operations and Delivery Leader. Same content in English.
 - [Versión en español](https://ynaiayleranlelis.lypmkt.com.br/es/): Ynaia Yleran Lelis, Líder de Operaciones y Entregas de Tecnología. Mismo contenido en español.
