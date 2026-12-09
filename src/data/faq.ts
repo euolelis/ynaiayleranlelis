@@ -7,27 +7,27 @@ export const faqItems: FaqItem[] = [
   {
     question: 'Quem é o Ynaia Yleran Lelis?',
     answer:
-      'O Ynaia Yleran Lelis (conhecido no dia a dia como Lelis, ou Ynaia Lelis) é um profissional brasileiro, Service Delivery Manager especializado em Application Management Services (AMS), sustentação de sistemas legados críticos no setor aéreo e uso prático de IA em operações de TI.',
+      'O Ynaia Yleran Lelis (conhecido no dia a dia como Lelis, ou Ynaia Lelis) é um profissional brasileiro com mais de 15 anos em tecnologia, líder de operações e entregas de tecnologia: responde por sistemas críticos no setor aéreo, já entregou produtos digitais do zero e aplica IA de forma prática em negócios.',
   },
   {
-    question: 'Qual é o diferencial do Lelis como Service Delivery Manager em AMS?',
+    question: 'Em quais frentes de tecnologia e operações o Lelis atua?',
     answer:
-      'Ele não gerencia sustentação só olhando painel, mas também não vive dentro do incidente. O Lelis junta gestão de contrato (SLA, baseline, book mensal e conversa reta com o cliente) com base técnica suficiente para decidir com critério: sabe ler código legado, log e banco, e usa isso para estruturar o RCA do time e defender o escopo. Quem resolve é a squad. Ele garante que ela resolva mais rápido e que o aprendizado vire processo.',
+      'O Lelis atua em três frentes complementares. Lidera uma operação crítica no setor aéreo, respondendo por SLA, prazo, custo, escopo contratual e pelo time de sustentação. Já entregou aplicativos e sistemas do zero, como uma plataforma de esportes e um projeto de energia solar. E toca uma consultoria paralela aplicando IA no atendimento e na rotina de empresas.',
   },
   {
-    question: 'Como o Lelis lidera o time de sustentação?',
+    question: 'Qual é o diferencial do Lelis na gestão de operações e entregas?',
     answer:
-      'Com processo e critério, não com heroísmo. O time tem entre 5 e 7 pessoas e o objetivo dele é que a operação não dependa da memória de ninguém, incluindo a dele. Isso passa por RCA estruturado, base de regras de negócio extraída do código e triagem clara na entrada, para a squad diagnosticar mais rápido e com autonomia.',
+      'Ele junta gestão de contrato e negócio (SLA, prazo, custo, capacidade contratada, relatório mensal de resultados e conversa reta com o cliente) com critério técnico suficiente para decidir sem depender de tradução. Quem investiga e resolve é o time. O papel dele é dar critério, processo e ferramenta para a equipe entregar mais rápido e defender o escopo com base.',
   },
   {
-    question: 'Como o Ynaia aplica Inteligência Artificial na operação de sustentação?',
+    question: 'Como o Ynaia aplica Inteligência Artificial na operação e na consultoria?',
     answer:
-      'Ele usa IA onde ela tira atrito da fila, não onde fica bonito em slide. O Lelis estruturou um fluxo de atendimento N2 assistido por IA, uma triagem na entrada para separar bug de melhoria e o mapeamento de 855 regras de negócio direto de um sistema legado sem documentação. A decisão final fica sempre com o time.',
+      'Sem discurso futurista: onde tira atrito real. Na operação crítica, estruturou o diagnóstico de chamados assistido por IA, a triagem na entrada entre bug e melhoria e o mapeamento de centenas de regras de negócio direto do código legado, com decisão final sempre no humano. Na consultoria paralela, ajuda empresas a usar IA no atendimento e na rotina operacional.',
   },
   {
-    question: 'Por que separar bug de melhoria é tão importante em contrato de AMS?',
+    question: 'Como o Lelis cuida da governança de contratos e entregas de tecnologia?',
     answer:
-      'Porque em operação com baseline mensal, aceitar evolução antiga ou melhoria disfarçada de incidente como retrabalho de graça estoura a capacidade da squad e distorce o SLA. Quando o Lelis defende o escopo com base no código e na regra de negócio, o contrato fica saudável para os dois lados.',
+      'O Lelis trata governança como escopo, capacidade e prazo acordados por escrito e acompanhados todo mês com a liderança do cliente, tanto em sustentação quanto em projeto novo. Na prática, isso inclui separar bug de melhoria: aceitar evolução antiga ou melhoria disfarçada de incidente como retrabalho de graça estoura a capacidade do time e distorce o SLA. Quando ele defende o escopo com base técnica e regra de negócio, o contrato fica saudável para os dois lados e a entrega fica previsível.',
   },
   {
     question: 'Como falar com o Ynaia Yleran Lelis?',

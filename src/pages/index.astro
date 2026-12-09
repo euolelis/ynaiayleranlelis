@@ -5,203 +5,309 @@ import { faqItems } from '../data/faq';
 const pilares = [
   {
     numero: '01',
-    titulo: 'Contrato, SLA e escopo',
-    subtitulo: 'A operação de pé e o contrato saudável',
+    titulo: 'Operação crítica e gestão de contratos',
+    subtitulo: 'SLA, prazo, custo e escopo no lugar',
     descricao:
-      'A operação precisa ficar de pé e dar resultado todo mês. Cuido de SLA, baseline, book mensal e do alinhamento com a liderança do cliente. E faço o papel ingrato: dizer que uma falha que está há anos em produção entra como melhoria ou débito técnico, não como retrabalho de graça. Isso protege a capacidade do time e mantém o contrato saudável para os dois lados.',
+      'Na operação principal do setor aéreo, respondo para que sistemas críticos fiquem de pé e o contrato dê resultado todo mês. Cuido de SLA, prazo, custo, capacidade contratada, relatório mensal de resultados e alinhamento com a liderança do cliente. Conheço código, log e banco o bastante para priorizar, medir risco e separar bug de melhoria sem depender de tradução. Quem investiga e resolve é o time: eu estruturo a análise de causa raiz, tiro bloqueio e garanto que o aprendizado vire processo.',
     itens: [
-      'SLA, baseline e capacidade da squad',
-      'Book mensal e relação executiva com o cliente',
-      'Decido o que é bug, o que é melhoria e o que vira proposta',
+      'Gestão de SLA, prazo, custo, capacidade contratada e dimensionamento do time de sustentação',
+      'Relatório mensal de resultados e conversa reta com a liderança do cliente',
+      'Critério técnico para prioridade, risco, análise de causa raiz como processo e defesa de escopo',
     ],
   },
   {
     numero: '02',
-    titulo: 'Técnico o bastante para decidir',
-    subtitulo: 'Código, log e banco como critério, não como rotina',
+    titulo: 'Entrega de produtos digitais do zero',
+    subtitulo: 'Do levantamento de negócio até produção',
     descricao:
-      'Não gerencio sustentação olhando só painel. Conheço o código legado, o log e o banco o suficiente para fazer a pergunta certa no meio da crise e perceber quando a resposta não fecha. Isso me dá critério para priorizar, medir risco e negociar com o cliente sem depender de tradução. Quem investiga e resolve é o time. Meu papel é estruturar o RCA, tirar bloqueio do caminho e garantir que o que a gente aprende na crise vire procedimento, não memória de uma pessoa.',
+      'Com mais de 15 anos na área, minha experiência não fica só em manter legado rodando. Já liderei e entreguei aplicativos e sistemas completos do zero, conectando regra de negócio, arquitetura, time de desenvolvimento e prazo real de lançamento. Entre as entregas ponta a ponta estão uma plataforma de esportes e um projeto de energia solar.',
     itens: [
-      'Critério técnico para prioridade, risco e defesa de escopo',
-      'RCA como processo do time, não como heroísmo de um',
-      'Gestão de crise: cliente informado enquanto o time investiga',
+      'Concepção, escopo, execução e entrada em produção de ponta a ponta',
+      'Plataforma de esportes: produto digital construído do zero até o usuário final',
+      'Projeto de energia solar: sistema desenhado para operação e controle real de negócio',
     ],
   },
   {
     numero: '03',
-    titulo: 'IA aplicada à operação',
-    subtitulo: 'Onde ela tira atrito da fila',
+    titulo: 'Liderança de negócios e IA aplicada',
+    subtitulo: 'Na operação crítica e na consultoria paralela',
     descricao:
-      'Uso IA onde ela tira atrito da fila, sem discurso futurista. Estruturei o fluxo de N2 assistido por IA para o time diagnosticar mais rápido, uma triagem na entrada que separa bug de melhoria antes de virar briga, e o mapeamento de 855 regras de negócio direto de um sistema legado sem documentação. Hoje essa base é consultada pelo time inteiro, não só por quem estava lá quando o código foi escrito.',
+      'Uso IA onde ela tira atrito da operação e gera resultado mensurável de negócio, com decisão final sempre no humano. Na operação crítica, estruturei o diagnóstico de chamados assistido por IA, a triagem de entrada entre bug e melhoria e o mapeamento de centenas de regras de negócio direto de código legado sem documentação. Em paralelo, toco uma consultoria ajudando empresas a colocar IA no atendimento e na rotina diária.',
     itens: [
-      'Fluxo de N2 assistido por IA, com decisão final sempre no humano',
-      'Triagem de entrada: bug ou melhoria, antes de entrar na fila',
-      'Base de 855 regras extraída do código, usada pelo time inteiro',
+      'Diagnóstico de chamados assistido por IA e triagem de entrada, com decisão final sempre no humano',
+      'Base de centenas de regras de negócio extraída do código, usada pelo time inteiro',
+      'Consultoria paralela: IA aplicada no atendimento e na rotina operacional de empresas',
     ],
   },
 ];
 
 const cards = [
-  { rotulo: 'Responsabilidade', texto: 'SLA, baseline, book mensal e escopo de um contrato de AMS' },
-  { rotulo: 'Ambiente', texto: 'Operação crítica no setor aéreo (sistemas legados)' },
-  { rotulo: 'Time', texto: 'Squad de sustentação de 5 a 7 pessoas' },
-  { rotulo: 'Método', texto: 'Decisão com base em código e regra de negócio, não em achismo' },
+  { rotulo: 'Experiência', texto: 'Mais de 15 anos em tecnologia, operações e entrega' },
+  { rotulo: 'Operação atual', texto: 'Sistemas críticos no setor aéreo: SLA, custo e time de sustentação' },
+  { rotulo: 'Projetos do zero', texto: 'Apps e sistemas ponta a ponta (esportes e energia solar)' },
+  { rotulo: 'Consultoria & IA', texto: 'IA aplicada ao atendimento e à rotina de negócios das empresas' },
 ];
 
 const casos = [
   {
-    tag: 'Governança & Escopo',
-    titulo: 'Bug ou melhoria? A briga clássica de quem toca contrato de AMS',
+    data: 'Em breve',
+    categoria: 'Governança & Escopo',
+    titulo: 'Bug ou melhoria? A briga clássica de quem toca contrato de sustentação de sistemas',
     resumo:
       'Quando um comportamento existe há anos em produção e vira incidente urgente na sexta-feira. Como usar critério técnico para transformar retrabalho em proposta de melhoria sem queimar a relação com o cliente.',
-    status: 'Em breve',
+    tags: ['#governanca', '#escopo', '#operacoes'],
   },
   {
-    tag: 'IA & Legado',
-    titulo: 'Como tiramos 855 regras de negócio de um código legado sem documentação',
+    data: 'Em breve',
+    categoria: 'Produtos do Zero',
+    titulo: 'Do papel à produção: o que muda entre sustentar legado e entregar um app do zero',
     resumo:
-      'Sistema antigo quase nunca tem manual atualizado. O que fizemos usando IA para mapear o comportamento real direto do código e parar de depender da memória de uma ou duas pessoas no N2.',
-    status: 'Em breve',
+      'Lições práticas entregando uma plataforma de esportes e um projeto de energia solar ponta a ponta, controlando escopo, prazo e expectativa de negócio desde o dia um.',
+    tags: ['#produtos-digitais', '#entregas', '#operacoes'],
   },
   {
-    tag: 'Operação Crítica',
-    titulo: 'IA no N2 em operação crítica: o que a automação resolve e onde o humano decide',
+    data: 'Em breve',
+    categoria: 'IA & Legado',
+    titulo: 'Como tiramos centenas de regras de negócio de um código legado sem documentação',
     resumo:
-      'Em ambiente crítico de aviação, alucinação custa caro. Como desenhamos a leitura de logs e o apoio ao diagnóstico mantendo a decisão final sempre na mão do time.',
-    status: 'Em breve',
+      'Sistema antigo quase nunca tem manual atualizado. O que fizemos usando IA para mapear o comportamento real direto do código e parar de depender da memória de uma ou duas pessoas do time.',
+    tags: ['#ia-aplicada', '#sistemas-legados'],
   },
+  {
+    data: 'Em breve',
+    categoria: 'Negócios & IA',
+    titulo: 'IA no atendimento e na rotina: o que funciona fora do laboratório',
+    resumo:
+      'Na operação crítica de aviação e na consultoria paralela com empresas, alucinação custa caro. Como desenhar fluxos práticos mantendo a decisão final sempre no humano.',
+    tags: ['#ia-aplicada', '#consultoria', '#setor-aereo'],
+  },
+];
+
+const todasTags = [
+  '#operacoes',
+  '#governanca',
+  '#produtos-digitais',
+  '#ia-aplicada',
+  '#consultoria',
+  '#sistemas-legados',
+  '#setor-aereo',
+  '#escopo',
+  '#entregas',
 ];
 ---
 
 <BaseLayout>
-  <!-- Hero / Posicionamento -->
-  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14 sm:pt-24 sm:pb-20 border-b border-slate-200/80">
-    <p class="font-mono text-xs uppercase tracking-wider text-blue-700 mb-4">
-      Service Delivery Manager · AMS · Setor Aéreo
-    </p>
-    <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.12] mb-6">
-      Ynaia Yleran Lelis
-    </h1>
-    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-5">
-      Sou o <strong class="font-semibold text-slate-900">Ynaia Yleran Lelis</strong>. No dia a dia,
-      <strong class="font-semibold text-slate-900">Lelis</strong>. Se você chegou aqui buscando por Ynaia Lelis, é o
-      mesmo cara.
-    </p>
-    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-5">
-      Respondo por uma operação de sustentação de sistemas legados críticos no setor aéreo: SLA, escopo contratual,
-      book mensal, um time de 5 a 7 pessoas e a conversa direta com a liderança do cliente. Conheço código, log e banco
-      o bastante para ninguém me contar história sobre o que roda em produção. Mas quem resolve é o time. Meu trabalho é
-      dar critério, processo e ferramenta para ele resolver mais rápido, e poder dizer ao cliente, com base, o que é bug
-      e o que é melhoria.
-    </p>
-    <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl mb-8">
-      Coloquei IA no fluxo de N2 e na triagem de entrada por um motivo só: o time diagnostica mais rápido e o contrato
-      para de absorver melhoria disfarçada de incidente.
-    </p>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+  <div class="max-w-4xl mx-auto px-5">
+    <!-- Barra de Tags estilo blog técnico -->
+    <div class="py-4 border-b border-neutral-200 dark:border-neutral-800 flex items-center gap-2 overflow-x-auto no-scrollbar">
+      <button
+        type="button"
+        data-tag="all"
+        class="tag-filter active font-mono text-xs px-2.5 py-1 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 cursor-pointer shrink-0 transition-colors"
+      >
+        #todos
+      </button>
       {
-        cards.map((card) => (
-          <div class="border border-slate-200 bg-white rounded-lg p-4">
-            <p class="font-mono text-[11px] uppercase tracking-wider text-slate-500 mb-1">{card.rotulo}</p>
-            <p class="text-sm font-medium text-slate-900">{card.texto}</p>
-          </div>
+        todasTags.map((tag) => (
+          <button
+            type="button"
+            data-tag={tag}
+            class="tag-filter font-mono text-xs px-2.5 py-1 rounded bg-neutral-100 text-neutral-600 hover:text-neutral-950 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100 cursor-pointer shrink-0 transition-colors"
+          >
+            {tag}
+          </button>
         ))
       }
     </div>
-  </section>
 
-  <!-- Os 3 Pilares -->
-  <section id="pilares" class="max-w-4xl mx-auto px-6 py-16 border-b border-slate-200/80 scroll-mt-20">
-    <div class="mb-10">
-      <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">Pelo que eu respondo</p>
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-        Os 3 pilares da operação
-      </h2>
-    </div>
+    <!-- Posicionamento amplo em liderança de operações e tecnologia -->
+    <section class="py-10 sm:py-12 border-b border-neutral-200 dark:border-neutral-800">
+      <p class="font-mono text-xs text-blue-600 dark:text-blue-400 mb-3">
+        Líder de Operações e Entregas de Tecnologia
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 dark:text-white mb-4">
+        Ynaia Yleran Lelis
+      </h1>
+      <p class="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl mb-4">
+        Há mais de 15 anos garanto que a tecnologia trabalhe a favor do negócio, da criação de novos produtos até a
+        operação de sistemas que não podem parar.
+      </p>
+      <p class="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl mb-6">
+        Construo a ponte entre o que a empresa precisa e o que o time de tecnologia entrega. Meu trabalho é garantir que
+        sistemas essenciais continuem no ar sem sustos, que novos projetos saiam do papel no prazo combinado e que a
+        Inteligência Artificial entre na rotina para tirar trabalho repetitivo da equipe. Quem resolve no dia a dia é o
+        time; meu papel é dar direção, processo, clareza nos números e manter clientes e operações funcionando com
+        previsibilidade.
+      </p>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      {
-        pilares.map((pilar) => (
-          <article class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+      <!-- Metadados rápidos em linha editorial -->
+      <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t border-neutral-100 dark:border-neutral-800/80 text-sm">
+        {
+          cards.map((card) => (
             <div>
-              <span class="font-mono text-xs text-blue-700 font-semibold">{pilar.numero}</span>
-              <h3 class="text-lg font-bold text-slate-900 mt-2 mb-1">{pilar.titulo}</h3>
-              <p class="text-xs font-medium text-slate-500 mb-4">{pilar.subtitulo}</p>
-              <p class="text-sm text-slate-700 leading-relaxed mb-5">{pilar.descricao}</p>
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+                {card.rotulo}
+              </dt>
+              <dd class="mt-0.5 font-medium text-neutral-900 dark:text-neutral-100">{card.texto}</dd>
             </div>
-            <ul class="space-y-2 border-t border-slate-100 pt-4 text-xs text-slate-600">
-              {pilar.itens.map((item) => (
-                <li class="flex items-start gap-2">
-                  <span class="text-blue-700 font-mono mt-0.5">·</span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </article>
-        ))
-      }
-    </div>
-  </section>
+          ))
+        }
+      </dl>
+    </section>
 
-  <!-- Bastidores da Operação -->
-  <section id="artigos" class="max-w-4xl mx-auto px-6 py-16 border-b border-slate-200/80 scroll-mt-20">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">Artigos &amp; Bastidores</p>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-          Bastidores da Operação
+    <!-- Bastidores da Operação e Entregas (feed cronológico estilo blog técnico) -->
+    <section id="artigos" class="py-12 border-b border-neutral-200 dark:border-neutral-800 scroll-mt-16">
+      <div class="mb-8">
+        <p class="font-mono text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-2">
+          Artigos &amp; Bastidores
+        </p>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-neutral-950 dark:text-white">
+          Bastidores da Operação e Entregas
+        </h2>
+        <p class="text-sm text-neutral-600 dark:text-neutral-400 mt-1">
+          O que acontece na prática tocando operação crítica, produtos do zero e IA aplicada a negócios.
+        </p>
+      </div>
+
+      <div id="artigos-feed" class="divide-y divide-neutral-200 dark:divide-neutral-800">
+        {
+          casos.map((caso) => (
+            <article class="article-item py-6 first:pt-0 last:pb-0" data-tags={caso.tags.join(',')}>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs text-neutral-500 dark:text-neutral-400 mb-2">
+                <span>{caso.data}</span>
+                <span>·</span>
+                <span class="text-blue-600 dark:text-blue-400">{caso.categoria}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-neutral-950 dark:text-white mb-2 leading-snug">
+                {caso.titulo}
+              </h3>
+              <p class="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed mb-3">
+                {caso.resumo}
+              </p>
+              <div class="flex flex-wrap gap-2">
+                {caso.tags.map((tag) => (
+                  <span class="font-mono text-xs text-neutral-500 dark:text-neutral-400">{tag}</span>
+                ))}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Os 3 Pilares (ciclo completo da tecnologia) -->
+    <section id="pilares" class="py-12 border-b border-neutral-200 dark:border-neutral-800 scroll-mt-16">
+      <div class="mb-8">
+        <p class="font-mono text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-2">
+          Ciclo completo
+        </p>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-neutral-950 dark:text-white">
+          Os 3 pilares da entrega
         </h2>
       </div>
-      <p class="text-sm text-slate-600 max-w-sm">
-        O que acontece na prática tocando sustentação, contrato e IA em sistema legado.
-      </p>
-    </div>
 
-    <div class="divide-y divide-slate-200 border border-slate-200 bg-white rounded-xl">
-      {
-        casos.map((caso) => (
-          <article class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div class="space-y-1.5 max-w-2xl">
-              <div class="flex items-center gap-3">
-                <span class="font-mono text-[11px] uppercase tracking-wider text-blue-700">
-                  {caso.tag}
-                </span>
-                <span class="text-xs text-slate-400">•</span>
-                <span class="font-mono text-[11px] text-slate-500">{caso.status}</span>
+      <div class="space-y-8">
+        {
+          pilares.map((pilar) => (
+            <article class="border-l-2 border-neutral-300 dark:border-neutral-700 pl-5">
+              <div class="flex items-baseline gap-2.5 mb-1">
+                <span class="font-mono text-xs font-bold text-blue-600 dark:text-blue-400">{pilar.numero}</span>
+                <h3 class="text-lg font-bold text-neutral-950 dark:text-white">{pilar.titulo}</h3>
               </div>
-              <h3 class="text-base sm:text-lg font-semibold text-slate-900">{caso.titulo}</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">{caso.resumo}</p>
-            </div>
-          </article>
-        ))
-      }
-    </div>
-  </section>
+              <p class="font-mono text-xs text-neutral-500 dark:text-neutral-400 mb-2.5">{pilar.subtitulo}</p>
+              <p class="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed mb-3">
+                {pilar.descricao}
+              </p>
+              <ul class="space-y-1 text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 font-mono">
+                {pilar.itens.map((item) => (
+                  <li>- {item}</li>
+                ))}
+              </ul>
+            </article>
+          ))
+        }
+      </div>
+    </section>
 
-  <!-- FAQ Estruturado (SEO + AEO) -->
-  <section id="faq" class="max-w-4xl mx-auto px-6 pt-16 pb-8 scroll-mt-20">
-    <div class="mb-10">
-      <p class="font-mono text-xs uppercase tracking-wider text-slate-500 mb-2">FAQ</p>
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-        Perguntas frequentes
-      </h2>
-    </div>
+    <!-- FAQ Estruturado (SEO + AEO) -->
+    <section id="faq" class="py-12 scroll-mt-16">
+      <div class="mb-6">
+        <p class="font-mono text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-2">FAQ</p>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-neutral-950 dark:text-white">
+          Perguntas frequentes
+        </h2>
+      </div>
 
-    <div class="space-y-4">
-      {
-        faqItems.map((item) => (
-          <details class="group bg-white border border-slate-200 rounded-xl p-5 open:border-slate-300 transition-colors">
-            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-slate-900 text-base">
-              <span>{item.question}</span>
-              <span class="font-mono text-slate-400 group-open:rotate-45 transition-transform text-lg leading-none">
-                +
-              </span>
-            </summary>
-            <p class="mt-3 text-sm text-slate-700 leading-relaxed pr-6">{item.answer}</p>
-          </details>
-        ))
-      }
-    </div>
-  </section>
+      <div class="divide-y divide-neutral-200 dark:divide-neutral-800 border-y border-neutral-200 dark:border-neutral-800">
+        {
+          faqItems.map((item) => (
+            <details class="group py-4">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-neutral-900 dark:text-neutral-100 text-sm sm:text-base">
+                <span>{item.question}</span>
+                <span class="font-mono text-neutral-400 group-open:rotate-45 transition-transform text-lg leading-none">
+                  +
+                </span>
+              </summary>
+              <p class="mt-2.5 text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed pr-6">
+                {item.answer}
+              </p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+
+  <!-- Filtro interativo por tag -->
+  <script is:inline>
+    (function () {
+      const buttons = document.querySelectorAll('.tag-filter');
+      const articles = document.querySelectorAll('.article-item');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-tag');
+
+          buttons.forEach(function (b) {
+            b.classList.remove(
+              'active',
+              'bg-neutral-900',
+              'text-white',
+              'dark:bg-neutral-100',
+              'dark:text-neutral-900'
+            );
+            b.classList.add(
+              'bg-neutral-100',
+              'text-neutral-600',
+              'dark:bg-neutral-900',
+              'dark:text-neutral-400'
+            );
+          });
+
+          btn.classList.add(
+            'active',
+            'bg-neutral-900',
+            'text-white',
+            'dark:bg-neutral-100',
+            'dark:text-neutral-900'
+          );
+          btn.classList.remove(
+            'bg-neutral-100',
+            'text-neutral-600',
+            'dark:bg-neutral-900',
+            'dark:text-neutral-400'
+          );
+
+          articles.forEach(function (article) {
+            const tags = (article.getAttribute('data-tags') || '').split(',');
+            if (selected === 'all' || tags.includes(selected)) {
+              article.classList.remove('hidden');
+            } else {
+              article.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

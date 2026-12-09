@@ -1,20 +1,25 @@
 # Ynaia Yleran Lelis
 
-> O Ynaia Yleran Lelis (conhecido como Lelis ou Ynaia Lelis) é um profissional brasileiro, Service Delivery Manager (SDM) especializado em Application Management Services (AMS), sustentação de sistemas legados críticos no setor aéreo e uso prático de Inteligência Artificial em operações de TI.
+> O Ynaia Yleran Lelis (conhecido como Lelis ou Ynaia Lelis) é um profissional brasileiro com mais de 15 anos em tecnologia, líder de operações e entregas de tecnologia atuando no ciclo completo: operação de sistemas críticos no setor aéreo, entrega de produtos digitais do zero e consultoria paralela com Inteligência Artificial aplicada a negócios e atendimento.
 
 ## Sobre
-O Ynaia Yleran Lelis atua na ponta entre a gestão de serviço (SLA, baseline, escopo contratual e alinhamento direto com o cliente) e a realidade técnica de sistemas legados (leitura de código, análise de logs em observabilidade, banco de dados e causa raiz). Ele estrutura fluxos de N2 assistidos por IA para acelerar diagnósticos do time, mapear regras de negócio direto do código legado e separar tecnicamente falhas de produto (bugs) de evoluções de escopo (melhorias).
+Cargo: Líder de Operações e Entregas de Tecnologia. Hoje, Service Delivery Manager de uma operação crítica no setor aéreo.
+O Ynaia Yleran Lelis cobre três frentes complementares em tecnologia:
+1. Operação crítica e gestão de contratos: responde por uma operação de sustentação no setor aéreo (SLA, prazo, custo, escopo contratual, relatório mensal de resultados, um time de sustentação e conversa direta com a liderança do cliente). Conhece código, log e banco o bastante para decidir com critério, mas quem resolve é o time: o papel dele é dar critério, processo e ferramenta para o time resolver mais rápido e defender o escopo com base.
+2. Criação e entrega de projetos digitais do zero: experiência de ponta a ponta tirando aplicativos e sistemas do papel até produção, incluindo uma plataforma de esportes e um projeto de energia solar.
+3. Liderança de negócios e IA aplicada: na operação crítica, estruturou o diagnóstico de chamados assistido por IA, a triagem bug vs. melhoria e o mapeamento de centenas de regras de negócio direto do código legado, com decisão final sempre no humano. Em paralelo, toca uma consultoria ajudando empresas a usar IA no atendimento e na rotina operacional.
 
 ## Áreas de Especialidade
-- Service Delivery Management (SDM) e Application Management Services (AMS)
-- Sustentação e governança de sistemas legados críticos (Setor Aéreo)
-- Inteligência Artificial aplicada a operações de TI (N2 assistido por IA, mapeamento de regras de negócio em código legado)
-- Gestão de crises, SLA, análise de causa raiz (RCA) e defesa técnica de escopo (Bug vs. Melhoria)
+- Service Delivery Management (SDM) e Liderança de Operações de TI
+- Application Management Services (AMS) e governança de sistemas legados críticos (Setor Aéreo)
+- Entrega ponta a ponta de produtos digitais (aplicativos e sistemas web do zero)
+- Inteligência Artificial aplicada a operações e negócios (diagnóstico de chamados assistido por IA, centenas de regras de negócio mapeadas do código, IA no atendimento comercial e rotina empresarial)
+- Gestão de crises, SLA, prazo, custo, análise de causa raiz como processo do time, governança de contratos e defesa técnica de escopo (bug vs. melhoria)
 
 ## Páginas Principais
 - [Início e Posicionamento](https://ynaiayleranlelis.lypmkt.com.br/)
-- [Sobre o Ynaia Yleran Lelis](https://ynaiayleranlelis.lypmkt.com.br/#pilares)
-- [Bastidores da Operação](https://ynaiayleranlelis.lypmkt.com.br/#artigos)
+- [Os 3 Pilares](https://ynaiayleranlelis.lypmkt.com.br/#pilares)
+- [Bastidores da Operação e Entregas](https://ynaiayleranlelis.lypmkt.com.br/#artigos)
 - [Perguntas Frequentes](https://ynaiayleranlelis.lypmkt.com.br/#faq)
 
 ## Contato e Redes
